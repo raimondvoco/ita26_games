@@ -1,0 +1,449 @@
+SYNCHRONICITY - v85 changes
+  - The memories of Hikari happen in the right place now. When you find the third photo piece of a day, the
+    photograph is put together and shown to you full screen: a place you know, with a girl in it who is too blurred
+    to make out. Your goal changes to going there:
+      Day 1: the swings at the Playground. She's sitting on the swing, swinging.
+      Day 2: the campfire at Lantern Camp. She's sitting on the log by the fire.
+      Day 3: the edge of the sea on the Open Beach. She's standing where the waves come in.
+      Day 4: the platform at the train station. She's waiting with a suitcase.
+    She has a little photo card over her. Walk up and talk to her, and the memory plays (warm sepia, her lines,
+    then she fades). The day's way forward opens after the memory, not just after the pieces. If you try to go on
+    before, Hitori says where the photo showed.
+  - Lag in the dark places: I couldn't make it lag on my side (the dark areas ran at a steady 60 frames a second
+    before and after these changes), but I took out two things that could slow some computers down there:
+      - The darkness layer was a whole new full-screen image every frame. It's now made once and reused.
+      - Part Two's censoring code was hooked into every picture the game draws, even in the dream. It now only
+        switches on while Part Two is drawing a frame.
+
+SYNCHRONICITY - v84 changes
+  - Nobody walks under a roof any more. Beside some buildings (Mochi's cottage in Sprout Meadow, for one) there was a
+    strip of ground you could walk on that was under the roof's overhang, so your party showed up as dark shapes on
+    top of the roof. The ground right beside the upper part of every building, and just behind it, is blocked now,
+    in every area of the dream. (I checked that every exit and every person you need to talk to can still be
+    reached.) The bottom two rows beside a building, by its door, stay open.
+  - Lantern Camp (Gloomwood): your tent was tucked under the edge of the trees, half hidden by the canopy in the dark.
+    It's in the clearing now, just left of the fire, with a lantern hanging by the flap, its own warm light around
+    it, and a little moon card over it when it's time to sleep. The same moon card shows over the bed or tent that
+    ends any day, whenever the goal says to rest or sleep.
+  - The activity cards are drawn over the treetops and roofs now, so a canopy can't hide one.
+
+SYNCHRONICITY - v83 changes
+  THE START, AND BETWEEN THE TWO PARTS
+  - A content warning now opens the game, once each time it's started, before the title screen: what the story deals
+    with (depression, self-harm, suicide, the blurred aftermath of a suicide, vomiting, strong language, flashing
+    lights and sudden loud sounds), that it's fiction, and findahelpline.com.
+  - No more "PART TWO" card. The end of the dream goes black (the voice saying "...Hitori?"), and that black is the
+    inside of her eyelids: she wakes up in her room straight away. For the first few seconds you can move, a faint
+    line at the top of the screen shows the controls.
+  - There's still no chapter select, on purpose.
+  SAVING AND SETTINGS
+  - Part One: "Save game" is in the pause menu now, so you can save anywhere you're free to walk (not only at save
+    points). The game also saves itself into the slot you're playing in every time you walk into a new place.
+  - Part Two: the pause menu (Tab or P) is Resume / Settings / Save game / Quit to title. Save game lets you pick one of
+    the three slots. Each new part of the story (a new day, the dream, the ending) also saves itself into the slot
+    you were playing in. You can pause on the train and in the station too. Settings are the same as before: mouse
+    sensitivity, field of view, invert Y, head bob, subtitle size, film effects, volume.
+  PART ONE: THE TORN PHOTOGRAPH (more to find, and it's required)
+  - Each day of the dream, three pieces of a torn photograph are hidden away from the main paths (12 in all). They
+    glint. You have to find all three before the day's way forward opens: the path to the old well on day 1, the webs
+    on day 2, the deep water at the end of the pier on day 3, the antenna tower on day 4. Hitori says so if you try
+    to go on without them. The goal line and the journal show how many you've found ("Photo pieces: 1/3").
+      Day 1: Sprout Meadow, the Overgrown Garden, the Crossroads.
+      Day 2: Gloom Marsh, the Key Ruins, the castle's Great Hall.
+      Day 3: the Open Beach, the Rooftop Pool, the Turtle Hut.
+      Day 4: the Night Market, Glitch Alley, the Rooftops.
+  - Hikari's sprite is in Part One now. When the third piece of a day is found, a memory surfaces: the screen goes
+    warm and sepia, and the girl from the photograph (Hikari, though Hitori can't remember her name, so she's "???")
+    is standing right next to her for a moment. The four memories: pushing her on the swings; climbing into Hitori's
+    bed after a nightmare; racing into the sea and always letting Hitori win; telling her she got into university
+    and begging her to visit. Then she's gone.
+  - After all four days the photograph is whole: two girls on one swing. Hitori keeps it ("I'm keeping this."), and
+    it goes into the journal.
+  PART TWO
+  - The photograph from the dream: if Hitori put it back together, it's standing in a little wooden frame on her
+    nightstand when she wakes up. She doesn't remember putting it there. In the ending, Hikari finds it too.
+  - Hikari comes home (the bad ending now starts much earlier, in 3D). Hikari is on the last train, in the subway
+    from the dream, but real now. You sit in the carriage in the dark tunnel, with lights going past and the rumble
+    of the train. Eleven messages to Hitori, none read. She worries out loud about leaving, and Mum, and how Hitori
+    always sounds normal. You choose whether to call her (it goes to voicemail) or text again. The train pulls into
+    the station and brakes, the doors open, and you walk off onto the platform. The train leaves behind you, and you
+    climb the long stairs up. At the top you're on her street at night, wet from the rain, with the city lit up.
+    Every window of the house is dark ("She always leaves the hall light on for me."). In through the gate and the
+    front door, "Hitori? I'm home.", and the ending goes on from there as before.
+    The station and the train are a real 3D model: "FREE // Subway Station & R46 Subway" by Alex Murias
+    (Unikosplay), CC-BY-4.0, credited on the end card. It's simplified and packed small for the game
+    (js/p2_station_data.js), and it starts loading in the background during the bad day so there's no wait.
+  - Day 2's evening: going out for food. When the day's list is done, she's hungry and the fridge is empty. The
+    noodle stand on the corner is open late. You go out of the front door, through the gate and along the street to
+    a little stall with a red NOODLE KING sign and lanterns, the cook a shape against the light. You order (shoyu,
+    spicy miso, or whatever's cheapest) and pay. "Thought that place was empty." Then you come home and eat at the
+    counter. She can't go to bed hungry. "Maybe I can do that again. Not tomorrow. But again."
+  - The bad day's house doesn't hold still (more MiSide-style changes, on top of the room swap and the darkroom):
+      - The front door opens onto the upstairs hall, right in front of her own bedroom door.
+      - She counts the stairs going up: fifteen. There have always been fourteen.
+      - Every so often, a door behind her closes on its own, with a bang (only doors she isn't looking at).
+      - The family photo in the hall has been turned round to face the wall. On the back, in pencil: "Don't look."
+
+SYNCHRONICITY - v82 changes
+  - The bad ending: the noose could be seen from downstairs. The censoring squares and the rope drawn over them are
+    put on the screen flat, after the 3D picture, so they showed through floors and walls. Now they're only drawn
+    when there's a clear line from your eyes to her (nothing solid in the way). She isn't there at all when you're
+    downstairs or partway up the stairs, and she isn't there before Hitori's door opens, so nothing shows through
+    the stairwell or the crack in the door.
+  - Part Two has no pointers any more (the v80 goal marker and its edge arrows are gone). Part One keeps its
+    activity cards.
+
+SYNCHRONICITY - v81 changes
+  - Part One: the activity markers have no words now. Each activity has a little floating card drawn the same way as
+    the notebook that floats over someone with a quest for you (dark edge, white border, cream page, the little stalk,
+    the same bob), with a tiny picture on it instead of the notebook's lines: a cone (baking), a fish (fishing), waves
+    (swimming), a star (the playground rides), a joystick (arcade cabinets), three reels (slots), keys (the piano), a
+    brush (the easel). When one is in the area but off the screen, the arrow at the edge of the screen carries the same
+    small card instead of a name. The baking arrows have no words either.
+  - Part Two: the pointer says "upstairs" / "downstairs" with little up or down chevrons instead of words.
+  - The bad ending: what Hikari finds now reads as what it is. It's Hitori's own model, hanging from a rope from the
+    ceiling, her feet well off the floor, her head dropped forward, turning slowly one way and back. A cold light from
+    the window side falls on her so the shape stands out from the dark room. The body is pixelated out on the screen
+    like a censored photo: big squares over exactly where she is, so you can tell it's a person without seeing her. The
+    rope, the knot behind her head and the noose round her neck are drawn clear on top of the squares.
+
+SYNCHRONICITY - v80 changes
+  - The bad ending's door, made sure. Hitori's door is only open a crack when Hikari gets home. Pressing Z on it while
+    the "...Her door's open." subtitle was still up did nothing. And if the scene ever failed to start, using the door
+    the ordinary way would have shut it, because "open a crack" counted as "open". Now the scene starts by itself as soon as Hikari
+    walks up to the door (Z or a click still work too). During the scene the door is pushed all the way open and kept
+    there, so the view into the room is always clear.
+  - What she sees is a censored, mosaic-blurred shape now, instead of a plain black block.
+  - Part Two: a pointer for what to do next. A small pale marker floats over the thing the current goal is about:
+    the phone, the fridge, the computer, the calendar (the password hint), the polaroids, the bed, the fuse box in
+    the power cut (and the front door to get back in), Hitori's door in the bad ending, the front door and Hikari in
+    the good ending. On day 2 it points at the next thing on the list that still needs doing (medicine, shower, eat,
+    dishes). When it's behind you or off the screen, an arrow at the edge of the screen points the way, and it says
+    "upstairs" or "downstairs" when it's on another floor. It hides during cutscenes, menus and choices.
+  - Part One: pointers for the activities. Every activity has a small gold ★ tag floating over it: Bake (Coco's
+    café), Fish, Swim (the beach and the rooftop pool), the playground rides (Swings, Slide, Seesaw, Roundabout,
+    Ride), Arcade cabinets, Slots, Piano, Draw (the easel). When one is in the area but off the screen, a gold arrow at
+    the edge of the screen points to it, with its name (the three nearest).
+  - Baking: a big gold arrow bounces over the place you need to go next (the sacks and the fridge, then the bowl, the
+    waffle iron, the counter, the freezer, and the customer), and points from the edge of the screen when it's off it.
+
+SYNCHRONICITY - v79 changes
+  - Baking at Coco's happens in the café itself now, top-down, instead of on a separate minigame screen (like
+    OMORI's baking in Sweetheart's Castle). Press Z on the mixing bowl on the kitchen counter and a customer comes
+    in and orders at the front counter (a sunburnt boy, a lady in a big hat, a seagull, an old man). Then you walk
+    around the kitchen doing the job:
+      - flour and sugar from the sacks, eggs and milk from the fridge (either order)
+      - mix it at the bowl: Hitori stands at the counter and you tap Z to stir (a little meter over the bowl)
+      - put the batter in the waffle iron. It keeps baking while you walk around, with a heat meter over it and
+        steam coming off. Take it out when it's golden. Leave it too long and it smokes and burns.
+      - roll the cone on the counter (press Z when the marker is on the green seam)
+      - two scoops from the new freezer chest by the kitchen door (pick the flavours from a menu)
+      - walk it out to the customer at the counter
+    Whatever you're holding floats over Hitori's head (the bowl of batter, the waffle, the cone, the finished ice
+    cream). A small order card in the top-left shows the order, the next step and where to go. Same rewards as
+    before: up to four stars, a Homemade Cone and a tip. If you leave the café halfway through, the customer gives
+    up and goes home.
+  - Fishing happens in the world now too. It used to open a dark panel over the screen. Now Hitori stands at the
+    fishing spot holding a rod, the line goes out to a bobber on the water, and the prompts and the reel meter
+    show up right above her head.
+
+SYNCHRONICITY - v78 changes
+  PART TWO
+  - The ending door: in the bad ending, Hikari's door wouldn't open (the "is it locked?" check ran twice, and the
+    second time it shut the door it had just opened). It opens again, so the scene plays the way it's meant to.
+  - Doors are solid now. When a door is open, its leaf blocks you like a real door; you can't walk through it any
+    more (closed doors already blocked).
+  - Going to sleep: Hitori lies down in her actual bed (the camera sinks onto the pillow, tilts, the eyes blink
+    shut) instead of the camera flying into a corner of the room.
+  - The good days are quiet now. On day 1 there are only footsteps now and then (no whispering), and on day 2 there's
+    nothing at all. The whispering is kept for the bad day and the scary moments.
+  - Going outside: a power cut. On the first night, when Hitori goes to bed, the power goes out. The house goes dark
+    (the neon, the screens, the street lamps outside too), you get a torch, and the fuse box is outside by the side
+    gate. You go out the front door into the garden and the street (hedges, a path, the bins, a bench, a tree, the
+    city all around), flip the breaker, and go back in to bed. Hitori: "It's... nice out here, actually."
+  - Mom and Dad's story. They never appear, but the house tells it, the way it tells Hikari's. Five things to find
+    (the postcard and Dad's pre-paid prescription receipt on the dresser, his 2-years-sober coin on the bar, the
+    luggage tag and note on the covered motorbike, his work overalls and a cancelled boarding pass on the laundry
+    line, and Mom's missed video call on the wall screen). After three, Mom's letter is in the bedside drawer:
+    Grandma had schizophrenia, Mom grew up around it, and staying away was how she coped. Dad's rig rotations pay
+    for Dr. Laan. After reading it, Hitori can call Mom (it goes to voicemail; leaving a message counts as reaching
+    out toward the good ending).
+  - A bigger house that changes (MiSide-style). There's a basement now, 15 steps down from the new wing, next to the laundry: a boiler room
+    (Grandma's boxes, jars of preserves) and Mom's old darkroom with a red safelight, trays and prints drying on a
+    line (one is "Mum & Liina, 1981"). The house changes with the days: on the bad day every print on the line is
+    the same photograph, the boxes are open, and once, when Hitori opens her own bedroom door, she's standing in
+    her sister's room instead ("This isn't my room.").
+  - More things to do: a record player (a little song plays while you walk around, slightly off-key on the bad
+    day), the telescope upstairs (a view of the city: towers, lit windows, a sky bridge, flying cars going past),
+    feeding the fish, and making tea with the kettle.
+  PART ONE
+  - Baking at Coco's: a cooking minigame in the Seashell Café (in v79 it moved into the café itself, see above).
+  - Swimming. At the Open Beach and the Rooftop Pool you can walk into the water and swim: you're drawn from the
+    shoulders up with ripples around you, your friends follow you in, and the first time there's a little scene
+    (Caroline cannonballs, Steven guards the towels, Uku races you to a buoy that isn't there). The Old Pier's
+    water stays off limits (deep and dark).
+  - A couple more things to look at on the beach (names written in the sand, a message in a bottle).
+
+SYNCHRONICITY - v77 changes
+  - The walk into the city at the end: the house's lawn reached far past the garden and covered the street in a big
+    dark flat ground. The lawn now stops at the pavement, so the real street shows. The side street they walk
+    down is a proper street now: pavements with kerbs, buildings shoulder to shoulder on both sides with lit shop
+    windows, awnings, vertical neon signs, bins, parked cars, street lamps and people walking. They cross the main
+    road on a zebra crossing while the traffic stops and waits, then walk along the pavement past the noodle place on
+    Fourth, whose O flickers (Hikari mentions it).
+  - The study means something now. It's Hikari's study: her university offer with a sticky note ("not yet. she's not
+    ok yet."), the corkboard with the coach timetable and "tell her". Dad's server rack backs up the family's phones.
+    On day 1 it's still syncing a voice memo "from ♡". On day 2 you can listen to it: the memo Hikari recorded on the
+    coach the morning she left. Listening to it counts as reaching out (one of the choices that can bring the phone
+    call at the end), quiets the house for a while (no footsteps, no whispering), and Hikari finds out about it later.
+  - The wind outside is always there in Part Two now: in every room on every day, louder upstairs, loudest out on
+    the street in the last scene, and in the dealer's scene too.
+  - Sound Lab: the one sound that wasn't in the game yet, the car passing, is in now. Cars go past outside every so
+    often (muffled through the walls in the house, close and loud on the street).
+  - Whispering: your recording (freesound community, "creepy whispering 6690", in assets/sfx/whisper_source.mp3) is
+    now every whisper in the game. Each one plays a different part of it at a slightly different speed, panned to one
+    side. Part Two: all the whispers that were made up before. Part One: now and then while you walk through the
+    fear places, and at the creepy lines (the cold wind out of the hollow log, the thing swaying with no wind).
+
+SYNCHRONICITY - v76 changes
+  - Hikari has her new sprite sheet (front, back and both sides, with walking frames), scaled to the same 28x34
+    frames as everyone else with a dark outline to match the other characters. Used wherever her 2D sprite appears
+    (the subway dream, on the seat and on the platform). The old sheet is still in the v75 zip if you want it back.
+
+SYNCHRONICITY - v75 changes
+  - The playground: Hitori no longer says "there are five swings" (there are two). Now Caroline just challenges her
+    to a race on them.
+  - Far fewer hints about a fifth person in Part One. Removed or rewritten: the fifth chalk figure, the five dots on
+    the notice board, the faceless fifth figure on the sketchbook page, "five names, four graves" on the statue,
+    the scratched-out fifth initial in the booth, the tickets numbered 5 (the ticket Mina gives you is No. 6 now,
+    like the clocks), the "five chairs" card tables, "five patients, four beds" at the clinic, the sandcastle's
+    fifth tower, the "five is not a number" fortune, and the gap "for one more" in the statue ring.
+    Two hints are left on purpose: the blurred polaroid (key item) and Caroline's sketchbook ("one more, off to the
+    side, with no face").
+
+SYNCHRONICITY - v74 changes
+  - New portraits for Hitori, Hikari, Caroline, Steven and Uku, cut from the new dialogue sheets (happy, neutral, sad,
+    angry, scared; in assets/portraits_v74). The other emotions the script uses map onto these (blush/laugh/smug ->
+    happy, dark -> sad, worried/shock -> scared).
+  - New text box, laid out like the sheets: a square portrait box on the left, a long text box beside it, a small
+    name box above the text, chalky cream borders on black, and the little pointing hand when a line has finished.
+    Lines without a portrait (signs, narration, other people) use the full-width text box. Choice menus use the same
+    border and the hand as the cursor. Used everywhere in 2D: Part One and the subway dream.
+  - Battle cards use the new portraits too, shown whole on black, with a thin border in the emotion's colour.
+
+SYNCHRONICITY - v73 changes
+  - Movement: walking right as Hitori showed her facing left (her right-facing sprite sheet was a copy of the
+    left one). It's mirrored properly now.
+  - The shaky "crazy" font is gone everywhere (Part One and Part Two). Those lines use the normal font and no
+    longer jitter.
+  - Day 1 phone calls: the friends Hitori calls are her mind's version of them, so they no longer describe what she
+    did. They just put her down ("I don't even know why I was ever friends with you", "I only talked to you because
+    you were #####'s sister", "we have a group chat without you in it"...). The texts that follow are the same kind
+    of thing. In the dealer scene, the stranger now tells her: "That wasn't them. That was you, using their voices."
+    (Her friends' real side still comes out in Hikari's calls at the end.)
+  - Hitori is less over the top: no more screaming lines in capitals, the day-3 house is eerie rather than
+    openly supernatural (a lagging reflection becomes "I haven't slept, that's all", the breathing behind doors and
+    the ringing unplugged phone are gone or quieter), fewer floating whispers, fewer eyes on the walls, and the
+    ambient whispers come less often. She's still depressed, paranoid and hearing things, but she reacts like a
+    tired person trying to cope.
+  - Doors now fill their frames (they were narrower and shorter than the opening, leaving a gap at the top).
+  - The computer is online, in a limited way:
+      Edge opens on a new tab page with Seek (search), YouTube, the Daily Lantern (news), Skycast (weather),
+      OpenWiki, Maps and Lumen (her social page). Search only knows a handful of topics (her sister, voices, meds,
+      sleep, the city...); anything else returns a page that won't load. Typing an unknown address times out.
+      Searching anything about feeling low shows a support line card.
+      Every app does something now: the Store lets you browse (downloads pause), Word has her unfinished letter
+      you can add a line to, Excel the house budget, PowerPoint a birthday slideshow, Xbox her friends list and a
+      co-op game that won't update, Terminal takes a few commands, Media Player plays one music-box recording.
+  - The city is alive: traffic on the street out front (two lanes each way, some cars turning down the side street
+    to the river), more flying cars (some low and close), an advertising blimp, and people walking the pavements
+    and the river promenade, standing under awnings, some with umbrellas or glowing jacket trims.
+  - The house is bigger. A new wing behind it:
+      ground floor, through the back door (it opens now): the den (sofa, wall screen with the city news, a fish
+      tank, Dad's bar under a neon sign), the laundry room, and the workshop (workbench, tool wall, a motorbike
+      under a sheet, a roller door)
+      upstairs, through a new doorway off the landing: a corridor, the study (three screens, a server rack, a
+      corkboard of plans) and a roof terrace open to the city, with string lights
+    Everything new has things to look at (on day 1, day 3 and as Hikari).
+  - Cyberpunk lighting through the whole house, done the way Cyberpunk 2077's interiors do it: neon as an accent
+    against a lot of shadow, not as the main light. LED strips in the ceiling coves (magenta in the living room,
+    violet in Hitori's room, pink in Hikari's, teal in the kitchen), under-cabinet light, vertical strips framing
+    windows and the front door, a light on every stair edge leading you up, a neon moon over the sofa, a lock
+    panel by the front door, conduit along the ceilings, and small coloured pools of light (up to 12 lights at
+    once now, was 8). On day 3 they flicker; as Hikari they're dimmer.
+
+SYNCHRONICITY - v72 changes
+  - The subway dream: the carriage is redrawn to the characters' size (seated heads now reach the windows) and the
+    camera is zoomed in and follows you along the carriage, like Part One. New things in it: strip lights on the
+    ceiling, adverts above every window (face Up under one to read it; they fade in carriage 2, all turn into the same
+    photo in carriage 3, and are blank in carriage 4), a scrolling line display over the doors, grab poles, hanging
+    straps that sway, tunnel ribs and cables going past outside, faint reflections of the passengers in the glass, and
+    things on the floor to look at (an evening paper, a rolling soda can, an umbrella, a hair clip in carriage 4).
+    The platform in carriage 4 sits at the same height in every window, so Hikari is seen whole through the doors.
+  - The city outside no longer shifts and wobbles as you turn your head (the far buildings were being snapped to the
+    PS1 vertex grid; the city now draws without it, like the windows' glass).
+  - More depth in the night city: dozens more towers on both sides of the river, a far skyline layer, tall ring towers,
+    vertical light strips and floor bands on the buildings, pole billboards, neon banners and awnings over the street,
+    cables, and more flying cars.
+  - Posters: the glitched "hitori" poster is back, now in Hikari's room (east wall, next to your second poster).
+    The horned girl picture hangs in Hitori's room above the dresser and desk; look at it as Hitori: "It's me."
+
+SYNCHRONICITY - v71 changes
+  - Portraits back to the ones from v62 (the original game portraits), in the text boxes and on the battle cards.
+    The chart pictures are no longer loaded (js/v63.js is still in the folder but not used; to switch the chart
+    portraits back on, add <script src="js/v63.js"></script> after v30.js in index.html).
+  - Kept from the later versions: the smaller battle cards and the smaller text box.
+
+SYNCHRONICITY - v70 changes
+  - Portraits: your latest colour chart, with every background turned black (the chart's colour and grey dot screens
+    removed around each face). Used for the text boxes and the battle cards: assets/portraits_v63/blk_<name>_<emotion>.png.
+    (_blackbg.py in that folder is the script that made them, if you want to redo them from a new chart.)
+
+SYNCHRONICITY - v69 changes
+  - Part One text box: the portrait is smaller (42 x 42, was 64), the box is a little shorter and narrower, and the
+    text a little smaller to match.
+
+SYNCHRONICITY - v68 changes
+  - Portraits: your new square black chart is used everywhere (text boxes and battle cards):
+    assets/portraits_v63/sq_<name>_<emotion>.png (120 x 120). The older chart files are still in that folder, unused.
+  - Battle cards and the text-box portrait frame are square now, so every picture fits whole.
+
+SYNCHRONICITY - v67 changes
+  - Battle portraits: every colour picture has its background extended on both sides (its own colours and dot
+    screen continued outwards), so the whole picture fits the wider battle window without cropping or stretching.
+    The widened pictures are assets/portraits_v63/wide_color_*.png (156 x 136); the originals are still there.
+  - Battle cards back to the smaller v65 size.
+
+SYNCHRONICITY - v66 changes
+  - Battle cards show the whole chart picture (no cropping): the picture window has the chart box's own tall shape.
+
+SYNCHRONICITY - v65 changes
+  - Battle portraits come from your new colour chart (assets/portraits_v63/color_*.png).
+  - Battle cards are much smaller, about OMORI's size, one in each corner. The picture is cropped to the face
+    (scaled once, smoothly), the emotion sits small in the picture's corner, and the HP bar is underneath.
+
+SYNCHRONICITY - v64 changes
+  - Portraits use each chart box whole now (tall, like the chart) instead of a square cut from the middle.
+  - Text box: the portrait frame is a tall 60 x 78 frame (was 42 x 42), so the whole face and hair fit.
+  - Battle: the four cards are taller (86 instead of 70) with a bigger portrait window; the bottom two cards moved
+    up a little so everything still fits on screen.
+
+SYNCHRONICITY - v63 changes
+  - The night city, redone after your reference: low blocks round the house, a river full of reflected light, and across it
+    a skyline of very tall thin towers with blue-white windows, glowing edges, giant screen adverts, sky-bridges, a
+    stepped arcology and flying cars.
+  - Day 2: opening the blinds rolls them up and shows the same city in daylight (the old flat window picture is gone).
+  - Parents' room: the wallpaper no longer covers the windows (they show the city), the dressing-table mirror isn't hung
+    over the window any more, and the vase on its stand has moved from inside the door to the far corner.
+  - Day 3: throwing the phone no longer freezes the game (the phone in her hand hadn't been made yet that day).
+  - Part Two text is back to the subtitles at the bottom (a little bigger); the words type out like Part One's text
+    box and can't be skipped while they type.
+  - Portraits from your two charts: the black-background faces for every text box (Hitori, Steven, Caroline, Uku, and
+    Hikari in the subway), the coloured ones on the battle cards. The game's moods map onto the twelve faces like this:
+    neutral/happy/sad/angry as named, laugh = manic, blush = ecstatic, worried = depressed, shock = afraid,
+    scared = stressed out, dark = furious. Files: assets/portraits_v63/black_* and color_*.
+  - The end of Part One no longer shows an end screen: it fades out, someone says "...Hitori?", and she wakes up in
+    her room (Part Two, day 1).
+
+SYNCHRONICITY - v62 changes
+  COMPUTER
+  - Leaving the computer no longer traps you in the chair (it rolls back under the desk, and you're put on a free spot).
+  - The "my chest hurts / the photos on the wardrobe" sequence only happens on day 1 now, not every time you use the PC.
+  - After day 1 (or once you've logged in) the user name and password are filled in for you.
+  - Password clue: a cat calendar on the wall next to the desk, November, the 3rd circled: "Mochi came home 03.11".
+    After the first wrong password the top-left objective says where to look.
+  HOUSE
+  - Stairs are solid now: no open underside, and the gap between the storeys round the stairwell is closed.
+  - Parents' room: the wallpaper was papered right across their doorway. Fixed, you can go in.
+  - Day 3: the sticky notes are on Hitori's door itself (they swing with it), the takeout boxes sit on the kitchen
+    table, and the chair under the front door handle is a real chair you can see and bump into.
+  - Soft shadows under furniture are blended now instead of a flickering dot pattern (the "green thing").
+  - Pictures: every frame has its own painting (no more of the same flower painting everywhere), none hang over
+    each other, over windows or over doors; the three little pictures by the stairs are gone.
+  - Hitori's room: your two posters, plus her own. Hikari's room: five posters of her own. None of them appear
+    anywhere else in the house.
+  THE CITY
+  - A neon night city all round the house: lit towers, signs, holographic adverts, an elevated highway, the street
+    out front with lamps and parked cars, flying cars. Every window looks out at it (from wherever you stand),
+    including between the slats of the blinds. Day 2 sees it in hazy daylight; day 3 in red.
+  - When the camera pulls back outside at the end, you see the city around the house.
+  ENDINGS
+  - The bad ending: Hikari walks to Hitori's door and it opens properly; the camera no longer drifts off to an old
+    position.
+  - The good ending: when Hitori comes to the top of the stairs, the front door opens and Hikari waits at the bottom.
+    Hitori walks down, they talk, then Hikari follows you round the house (talk to her with Z; she says something
+    about each room). After a while she asks to go out. Use the front door: "That evening." The two of them walk out
+    into the city, and the camera rises over it.
+  TEXT
+  - Part Two's subtitles are now a Part One style text box at the bottom, with the name in a tag and the text typing
+    out. In both parts the text can't be skipped while it types; it's bigger in both.
+  - Day 2: the pills can't get stuck any more (the checklist ticks as soon as you choose).
+  PART ONE
+  - NPC portraits removed (only the four friends, and Hikari in the subway, have one).
+  - Fewer conversations about forgetting Uku: the nights at the cabin and the capsule hotel, the morning at the camp,
+    the castle and Lady Vesper talk about where they are instead. Uku is still part of the story.
+
+SYNCHRONICITY - v61 changes
+  - Hikari: new subway sprites (all 4 directions) and portrait made from your reference sheet; the "dark"
+    portrait is the same picture with her face scribbled out. (The running row wasn't used: the subway
+    has no running.)
+  - Hitori's first-person hand now uses the same hand as Hikari's (natural nails, same skin).
+  - Kitchen chairs turned to face the table. Living room plant moved out of the door's way (into the corner).
+  - Removed the old flat light-switch decals (one sat inside Hitori's doorway); the real switches stay.
+  - Computer mouse turned the right way round.
+  - Overlapping textures: faces laid exactly on top of each other (pictures on walls, drawer fronts, trims...)
+    are now lifted apart by a millimetre when the house is built (about 1600 of them), and the depth
+    buffer behind the film effects is 24-bit instead of 16-bit, which was making close surfaces flicker
+    through each other. The glow round bright trim (door frames) is toned down.
+
+SYNCHRONICITY - v60 changes (built on v59 with your Supabase database)
+
+THE DAYS (Part Two)
+  Day 1        unchanged
+  Dream 1      the dealer / blackjack (unchanged)
+  Day 2  NEW   a calmer day, only a little worse than day 1. Daylight through the blinds, a checklist
+               (take my medicine, have a shower, eat something, wash the dishes + optional: open the blinds,
+               feed Mochi, check the post). Small wrong things: a whisper from her sister's room, the TV,
+               a knock, the cat bowl. A heart drawn in the steam on the bathroom mirror. Diary, gift and
+               letter to read. Ends when she goes to bed.
+  Dream 2 NEW  the subway: top-down like Part One. Four carriages. Everyone on the last train home;
+               talk to all four, the lights go out in a tunnel, Hikari is gone. Nobody remembers her.
+               The carriages get colder and wronger; in the last one she's on the platform behind the
+               glass. Choice: "Bang on the glass" / "Let her go".
+  Day 3        the old psychotic day (was day 2). The phone now breaks HERE, not on day 2:
+               when it rings you choose "Call it back" or "Throw it".
+  Sister / Home  the two endings, unchanged except for new call-backs.
+  Saves made on the old "day 2" load as the new day 2.
+
+CHOICES
+  New: pill on day 2, open the blinds, read her letter, the gift, the diary, call back on day 3, the glass.
+  The good ending ("home") now needs 4 of 11 reaching-out choices.
+
+HIKARI'S ROOM
+  Fully furnished: bed + bear, nightstand, bookshelf, desk with diary, wardrobe with blazer, dresser
+  with a wrapped gift, corkboard, posters, a box, rug, lamp.
+
+PHONE / COMPUTER
+  Phone: new Notes tab (groceries, say sorry, dr kask, names), new messages for days 2 and 3.
+  Computer: new Chat app ("day trip crew" group chat that turns ugly). Desktop icons now in two columns.
+
+FIRST-PERSON ANIMATION
+  Rubbing her eyes when she wakes, taking a pill (hand to mouth), washing dishes (both hands),
+  holding a book/letter/diary in both hands to read it. Close-up hands now use your .blend hand
+  (white, red nails for Hitori) instead of the low-detail body hand.
+
+GRAPHICS
+  New finishing pass: soft glow, slight colour fringing, film grain, vignette that tightens with stress.
+  Soft shadows under furniture, darker corners where walls meet floor/ceiling, softer bright lights.
+  Turn it off in Settings > "Film effects" if it's slow.
+
+INTERIORS
+  More things in every room (books, plants, lamps, rugs, frames, coats, shoes, post pile, cat bowl...).
+
+PLACEHOLDERS (replace when you send Hikari's references)
+  assets/sprites/npc_hikari_down/left/right/up.png   (4 frames of 28x34 each, like the other sprites)
+  assets/portraits/npc_hikari_neutral.png, npc_hikari_dark.png
+
+DATABASE
+  js/core.js: if the Supabase script can't load (offline, or part_two_test.html) the game no longer
+  crashes; the session/telemetry calls just skip. Nothing else in your DB code was changed.
